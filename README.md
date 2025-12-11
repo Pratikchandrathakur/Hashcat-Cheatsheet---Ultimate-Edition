@@ -1,7 +1,7 @@
 # 🔐 Hashcat Cheatsheet - Ultimate Edition
 **The Comprehensive Guide to Hash Cracking with Hashcat**
 
-[![Hashcat](https://img.shields.io/badge/Hashcat-Latest-green. svg)](https://hashcat.net/hashcat/)
+[![Hashcat](https://img.shields.io/badge/Hashcat-Latest-green?style=for-the-badge&logo=hackaday&logoColor=white)](https://hashcat.net/hashcat/)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 > ⚠️ **Disclaimer**: This cheatsheet is intended for authorized security testing, CTF competitions, and educational purposes only. Always obtain proper authorization before attempting to crack hashes.
